@@ -11,4 +11,6 @@ staged - file is ready to be commited
 unmodified - unchanged
 git add file name - add changes to 
 commit  - it is record of change 
+push - upload local repo content to remote repo
+git push origin push 
 
